@@ -1,8 +1,19 @@
-# 📈 Indian Stock Analyzer
+# 📈 Advanced Stock Analyzer V3
 
-An advanced AI-powered stock analysis application specifically designed for the Indian stock market. This application helps investors identify profitable trading opportunities by analyzing stocks under ₹500 with potential returns of 10%+ within a week.
+An advanced AI-powered stock analysis application with **multi-market support** (India, US, Hong Kong), **wishlist management**, **email notifications**, and **dynamic return calculations**. Identify profitable trading opportunities with comprehensive technical and fundamental analysis.
 
-## 🎯 Features
+> **Latest Version: V3** - Use `streamlit run app_advanced_v3.py` to launch the latest version with all features.
+
+## 🎯 Features (V3)
+
+### ✨ New in V3
+- **🌍 Multi-Market Support**: India (NSE/BSE), US (NASDAQ/NYSE), Hong Kong (HKEX)
+- **💾 Wishlist System**: Save and reload analysis configurations
+- **📧 Email Notifications**: Automated alerts before market opens
+- **📊 Dynamic Returns**: No artificial 10% cap - calculates realistic targets
+- **🏷️ Smart Stock Tags**: Add stocks by name with autocomplete
+- **⏰ Market-Aware Timing**: Intelligent scheduling based on market hours
+- **📈 Insider Analysis**: Track insider trading activities (India market)
 
 ### Multi-Dimensional Analysis
 - **Multi-Timeframe Technical Analysis**: Analyzes 15-minute, hourly, and daily candles
@@ -76,12 +87,17 @@ Edit `.env` and add your API keys:
 - **Twitter API**: Optional, for enhanced sentiment analysis
 - **Alpha Vantage**: Optional, for additional fundamental data
 
-4. **Run the application**
+4. **Run the application (V3 - Latest)**
 ```bash
-streamlit run app.py
+streamlit run app_advanced_v3.py
 ```
 
 The application will open in your default browser at `http://localhost:8501`
+
+**Other versions available:**
+- `app_advanced_v2.py` - Version 2 (stable)
+- `app_advanced.py` - Version 1
+- `app.py` - Original version
 
 ## 📊 How to Use
 
